@@ -6,10 +6,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/auth")
+@RequestMapping("/HHH")
 public interface ILoginController {
 
-    @GetMapping("/health")
-    public String Health();
+//    @GetMapping("/health")
+//    public String Health();
 
 }
